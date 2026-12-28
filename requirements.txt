@@ -1,0 +1,57 @@
+# ==============================
+# Backend - FastAPI
+# ==============================
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+
+# ==============================
+# Database - PostgreSQL
+# ==============================
+sqlalchemy
+psycopg[binary]
+alembic
+
+# ==============================
+# Authentication - JWT
+# ==============================
+pwdlib[argon2]
+PyJWT
+
+# ==============================
+# PDF Processing
+# ==============================
+PyMuPDF
+
+# ==============================
+# RAG - LangChain
+# ==============================
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-text-splitters
+
+# ==============================
+# Embeddings
+# ==============================
+sentence-transformers
+
+# ==============================
+# Vector Database
+# ==============================
+chromadb
+
+# ==============================
+# LLM - Ollama (local)
+# ==============================
+langchain-ollama
+
+# ==============================
+# Testing
+# ==============================
+pytest
+pytest-cov
+httpx
