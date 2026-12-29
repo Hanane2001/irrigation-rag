@@ -33,6 +33,7 @@ langchain-core
 langchain-community
 langchain-chroma
 langchain-text-splitters
+langchain-groq
 
 # ==============================
 # Embeddings
@@ -55,3 +56,5 @@ langchain-ollama
 pytest
 pytest-cov
 httpx
+
+python-dotenv
