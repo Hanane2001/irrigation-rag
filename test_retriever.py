@@ -1,6 +1,4 @@
-
 from app.modules.rag.retriever import search_documents
-
 
 question = "How can farmers improve irrigation water management?"
 
