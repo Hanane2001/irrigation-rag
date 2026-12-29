@@ -33,7 +33,6 @@ langchain-core
 langchain-community
 langchain-chroma
 langchain-text-splitters
-langchain-groq
 
 # ==============================
 # Embeddings
@@ -48,7 +47,8 @@ chromadb
 # ==============================
 # LLM - Ollama (local)
 # ==============================
-langchain-ollama
+langchain-groq
+python-dotenv
 
 # ==============================
 # Testing
@@ -56,5 +56,3 @@ langchain-ollama
 pytest
 pytest-cov
 httpx
-
-python-dotenv
