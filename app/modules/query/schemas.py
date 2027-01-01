@@ -1,0 +1,18 @@
+from pydantic import BaseModel, Field
+
+class QueryRequest(BaseModel):
+    question: str = Field(
+        ...,
+        min_length=1,
+        max_length=2000,
+        description="User's irrigation-related question",
+    )
+
+class QuerySource(BaseModel):
+    source: str
+    page: int
+
+class QueryResponse(BaseModel):
+    question: str
+    answer: str
+    sources: list[QuerySource]
